@@ -376,5 +376,5 @@ MIT
 
 ## Author
 
-Pawel Mazz <pmazurki@me.com>
+[pmazurki](https://github.com/pmazurki)
 

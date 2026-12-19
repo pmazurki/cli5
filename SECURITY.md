@@ -4,12 +4,12 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 0.1.x   | :white_check_mark: |
+| latest  | :white_check_mark: |
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please report it by emailing:
-**pmazurki@me.com**
+If you discover a security vulnerability, please report it privately through
+**Security → Report a vulnerability** on this repository.
 
 Please do NOT create a public GitHub issue for security vulnerabilities.
 

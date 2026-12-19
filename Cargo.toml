@@ -2,7 +2,7 @@
 name = "cli5"
 version = "0.5.0"
 edition = "2021"
-authors = ["Pawel Mazz <pmazurki@me.com>"]
+authors = ["pmazurki"]
 description = "Modern Cloudflare CLI - REST & GraphQL API client"
 license = "MIT"
 repository = "https://github.com/pmazurki/cli5"
